@@ -142,6 +142,7 @@ Development Timeline:
 | 2024.06 | RPG | EMNLP'24<br><img src="images/paper_icon.png" width="16" height="16"> [Paper](https://arxiv.org/abs/2406.14979)<br><img src="images/code_icon.png" width="16" height="16"> [Code](https://github.com/haruhi-sudo/RPG) | RAG, QA, Multi-hop Reasoning | Search Engine, Retriever | LLaMA2, GPT3.5 | SFT |
 | 2023.10 | Self-RAG | ICLR'24<br><img src="images/paper_icon.png" width="16" height="16"> [Paper](https://arxiv.org/abs/2310.11511)<br><img src="images/code_icon.png" width="16" height="16"> [Code](https://github.com/AkariAsai/self-rag) | RAG, QA, Fact Verification | Retriever | LLaMA2 | SFT |
 | 2023.10 | FireAct | arXiv<br><img src="images/paper_icon.png" width="16" height="16"> [Paper](https://arxiv.org/abs/2310.05915)<br><img src="images/code_icon.png" width="16" height="16"> [Code](https://fireact-agent.github.io) | QA | Search API | GPT3.5, LLaMA2, CodeLLaMA | SFT |
+| Desktop app that gives your computer local photographic memory for you and your AI agents; works with Claude Code, Codex, or any MCP agent. | - | - | - | [ReMynd](https://remyndai.com) | - | - |
 
 #### Methods without Tools
 
